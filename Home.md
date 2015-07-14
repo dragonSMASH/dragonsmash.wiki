@@ -1,1 +1,1 @@
-Welcome to the dragonsmash wiki!
+refer to the design document page
