@@ -1,1 +1,1 @@
-refer to the design document page
+refer to the [design document](https://github.com/dragonSMASH/dragonsmash/wiki/Design-Document)
