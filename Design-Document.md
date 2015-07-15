@@ -79,4 +79,4 @@ The notification contains the lay time of the egg that was placed. A user can cl
 
 The player that laid the egg, after this process is over, earns money based on how much damage was done to other players' dragons, and their dragon also receives experience. When a dragon earns enough experience, it levels up and earns points that can be put toward improving its various stats. The dragon that laid the egg is now on cooldown, and has a period of time before it can lay another egg.
 
-In a rare occurrence, dragon eggs sometimes result in the birth of a new dragon, rather than dealing damage in an area. If this is the case, the player that laid the egg has the opportunity to claim the dragon if they have the capacity, and provided that no other players in the area kill the new dragon first, which they can do if they have any dragons that aren't on cooldown.
+In a rare occurrence, dragon eggs sometimes result in the birth of a new dragon, rather than dealing damage in an area. If this is the case, the player that laid the egg has the opportunity to claim the dragon if they have the capacity.
