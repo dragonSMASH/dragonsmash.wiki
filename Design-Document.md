@@ -62,6 +62,27 @@ active eggs
 ## Overview
 
 ## Server/API
+We'll use a REST API.
+
+    POST         /<ver>/auth/register
+    parameters:  phone number, username, e-mail
+    response:    success?, uid
+
+    POST         /<ver>/auth/login
+    parameters:  phone number, SMS validator
+    response:    success?, uid
+
+    GET          /<ver>/app/info
+    parameters:  uid
+    response:    update list
+
+    POST         /<ver>/users/update
+    parameters:  uid, location, timestamp
+    response:    success?
+
+    POST         /<ver>/dragons/lay
+    parameters:  uid, location, timestamp, dragon
+    response:    success?
 
 ## Application
 
