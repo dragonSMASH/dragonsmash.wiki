@@ -62,27 +62,31 @@ active eggs
 ## Overview
 
 ## Server/API
-We'll use a REST API.
+We'll use a REST API. With the exception of register, login, and status,
 
     POST         /<ver>/auth/register
-    parameters:  phone number, username, e-mail
-    response:    success?, uid
+    parameters:  username, password, phone, email
+    response:    player_id, token
 
     POST         /<ver>/auth/login
-    parameters:  phone number, SMS validator
-    response:    success?, uid
+    parameters:  username, password
+    response:    token
 
-    GET          /<ver>/app/info
-    parameters:  uid
-    response:    update list
+    POST         /<ver>/auth/logout
+    parameters:
+    response:    message
 
     POST         /<ver>/users/update
-    parameters:  uid, location, timestamp
-    response:    success?
+    parameters:  latitude, longitude
+    response:    message
 
     POST         /<ver>/dragons/lay
-    parameters:  uid, location, timestamp, dragon
-    response:    success?
+    parameters:  latitude, longitude, dragon
+    response:    message
+
+    GET          /<ver>/app/info
+    parameters:  TODO
+    response:    TODO
 
 ## Application
 
