@@ -62,7 +62,7 @@ active eggs
 ## Overview
 
 ## Server/API
-We'll use a REST API. With the exception of register, login, and status,
+We use a REST API. `register` and `login` return an authentication token as part of the response, and this token is required for every other type of request.
 
     POST         /<ver>/auth/register
     parameters:  username, password, phone, email
