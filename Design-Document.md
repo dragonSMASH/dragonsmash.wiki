@@ -6,53 +6,53 @@ dragonSMASH is an massively multiplayer, real-time game with online-offline inte
 
 ## Player
 
-Player
-- id
-- user
-- phone
-- username
-- email
-- auth_token
+    Player
+    - id
+    - user
+    - phone
+    - username
+    - email
+    - auth_token
 
-PlayerData
-- id
-- player
-- location
-- money
+    PlayerData
+    - id
+    - player
+    - location
+    - money
 
-PlayerDragon
-- id
-- player
-- base_dragon
-- experience
-- last_laid
-- effect
-- stats
+    PlayerDragon
+    - id
+    - player
+    - base_dragon
+    - experience
+    - last_laid
+    - effect
+    - stats
 
 ## Dragon
 
-Dragon
-- id
-- name
-- base stats
+    Dragon
+    - id
+    - name
+    - base stats
 
 ## Effects
 
-Effect
-- id
-- name
-- description
+    Effect
+    - id
+    - name
+    - description
 
 ## Egg
 
-Egg
-- id
-- player
-- dragon
-- location
-- lays_dragon_type
-- time
-- stats
+    Egg
+    - id
+    - player
+    - dragon
+    - location
+    - lays_dragon_type
+    - time
+    - stats
 
 # System Architecture
 
