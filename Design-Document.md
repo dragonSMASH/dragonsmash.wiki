@@ -62,7 +62,7 @@ dragonSMASH is an massively multiplayer, real-time game with online-offline inte
 We use a REST API. `register` and `login` return an authentication token as part of the response, and this token is required for every other type of request.
 
     POST         /api/<ver>/auth/register
-    parameters:  username, password, phone, email
+    parameters:  username, password, phone, email, latitude, longitude
     response:    player_id, token
 
     POST         /api/<ver>/auth/login
